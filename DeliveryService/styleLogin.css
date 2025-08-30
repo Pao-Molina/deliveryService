@@ -1,0 +1,122 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Pestañas */
+.tab-container {
+  display: flex;
+  justify-content: space-between;
+  border: 2px solid #043569;
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 10px;
+}
+
+.tab {
+  flex: 1;
+  padding: 12px 0;
+  border: none;
+  background: #043569;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 20px;
+  color: white;
+}
+.tab:hover {
+    background: #04589c;
+}
+
+.tab.active {
+  background: #0f55a0;
+  border-radius: 10px;
+  border-radius: 20px;
+  margin-right: 5px;
+  color: white;
+}
+
+/* Formulario */
+.form-container {
+  border: 1px solid #043569;
+  border-radius: 8px;
+  padding: 25px;
+}
+
+.form-container h2 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #034d8a;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #798895;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin: 10px 0 5px;
+  color: #034d8a;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #043569;
+  border-radius: 8px;
+  background: #f1f4fa;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.forgot {
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+.forgot a {
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #192740;
+}
+
+.forgot a:hover {
+  text-decoration: underline;
+}
+
+.btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: #043569;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #04589c;
+}

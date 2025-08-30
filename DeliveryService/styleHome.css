@@ -1,0 +1,85 @@
+/* Estilos generales del cuerpo */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4; /* Un color de fondo para el resto de la página */
+}
+
+/* Sección principal con la imagen de fondo */
+.hero-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('./img/Fondo.jpg');
+    height: 90vh; /* Altura del 80% de la ventana */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center; /* Centra verticalmente */
+    justify-content: flex-start; /* Alinea a la izquierda */
+    padding-left: 10%;
+}
+
+.hero-content {
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 4rem; /* Tamaño del texto "Track X" */
+    margin: 0 0 20px 0;
+}
+
+.track-button {
+    padding: 12px 25px;
+    font-size: 1rem;
+    background-color: #f0f0f0;
+    color: #333;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.track-button:hover {
+    background-color: #ddd;
+}
+
+/* Barra de navegación */
+.navbar {
+    background-color: white;
+    padding: 15px 10%;
+
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between; /* Espacio entre el logo y los links */
+    align-items: center;
+}
+
+.nav-logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+}
+
+.nav-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-menu li {
+    margin-left: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #555;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.nav-menu a:hover {
+    color: #000;
+}
